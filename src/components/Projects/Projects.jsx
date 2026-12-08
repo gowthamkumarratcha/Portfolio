@@ -5,6 +5,17 @@ import projects from '../../data/projects.js';
 import './Projects.css';
 
 const DEFAULT_USERNAME = 'gowthamkumarratcha';
+const SAVED_USERNAME_KEY = 'portfolio-github-user';
+
+function getSavedUsername() {
+  const saved = localStorage.getItem(SAVED_USERNAME_KEY);
+  // Migrate the previous profile so existing visitors pick up the renamed account.
+  if (saved === 'gowtham-32112') {
+    localStorage.setItem(SAVED_USERNAME_KEY, DEFAULT_USERNAME);
+    return DEFAULT_USERNAME;
+  }
+  return saved || DEFAULT_USERNAME;
+}
 
 function ProjectCard({ project, repo }) {
   const [imgError, setImgError] = useState(false);
@@ -26,8 +37,8 @@ function ProjectCard({ project, repo }) {
 }
 
 export default function Projects() {
-  const [username, setUsername] = useState(() => localStorage.getItem('portfolio-github-user') || DEFAULT_USERNAME);
-  const [draftUsername, setDraftUsername] = useState(() => localStorage.getItem('portfolio-github-user') || DEFAULT_USERNAME);
+  const [username, setUsername] = useState(getSavedUsername);
+  const [draftUsername, setDraftUsername] = useState(getSavedUsername);
   const [repositories, setRepositories] = useState([]);
   const [profile, setProfile] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -75,7 +86,7 @@ export default function Projects() {
     event.preventDefault();
     const clean = draftUsername.trim().replace(/^@/, '');
     if (!/^[a-z\d-]{1,39}$/i.test(clean)) { setError('Enter a valid GitHub username.'); return; }
-    localStorage.setItem('portfolio-github-user', clean);
+    localStorage.setItem(SAVED_USERNAME_KEY, clean);
     setUsername(clean);
     setRefreshKey((value) => value + 1);
     setDraftUsername(clean);

@@ -15,7 +15,7 @@ Personal portfolio website for **Ratcha Gowtham Kumar**, showcasing work in appl
 Requirements: Node.js and npm.
 
 ```bash
-git clone https://github.com/gowtham-32112/Portfolio.git
+git clone https://github.com/gowthamkumarratcha/Portfolio.git
 cd Portfolio
 npm install
 npm run dev
