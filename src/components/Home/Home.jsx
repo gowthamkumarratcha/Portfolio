@@ -14,7 +14,7 @@ export default function Home() {
           <p className="home-intro">I’m Ratcha Gowtham Kumar. I turn ideas into useful products—from an AI crop advisor for farmers to a community road hazard platform. I care about thoughtful engineering, clear user experiences, and shipping work people can try.</p>
           <div className="home-buttons">
             <a href="#projects" className="btn-primary">Explore my work <FaArrowDown aria-hidden="true" /></a>
-            <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary">View résumé <FaExternalLinkAlt aria-hidden="true" /></a>
+            <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary">View resume <FaExternalLinkAlt aria-hidden="true" /></a>
           </div>
           <div className="home-socials">
             <a href="https://github.com/gowtham-32112" target="_blank" rel="noopener noreferrer"><FaGithub aria-hidden="true" /> GitHub</a>
