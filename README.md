@@ -1,16 +1,51 @@
-# React + Vite
+# Gowtham Ratcha Kumar — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio website for **Ratcha Gowtham Kumar**, showcasing work in applied AI and full-stack development. The site includes an introduction, about section, skills, selected projects, and contact links.
 
-Currently, two official plugins are available:
+## Built with
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- Vite 8
+- React Icons
+- React GitHub Calendar
+- Oxlint
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Requirements: Node.js and npm.
 
-## Expanding the Oxlint configuration
+```bash
+git clone https://github.com/gowtham-32112/Portfolio.git
+cd Portfolio
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Vite prints the local development URL in the terminal (usually `http://localhost:5173`).
+
+## Available commands
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create a production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Check the source with Oxlint |
+
+## Featured projects
+
+- **KrishiSeva Agent** — AI-assisted crop disease guidance using leaf images and weather context.
+- **SafeRoute** — Community road hazard reporting and safer route discovery.
+- **RAMA AI** — Python terminal voice assistant prototype.
+- **BudgetByte** — Student finance dashboard for expenses and budgets.
+
+Project descriptions, links, and images are maintained in `src/data/projects.js` and `public/projects/`.
+
+## Deployment
+
+The project is configured for Vercel. Import the GitHub repository into Vercel and use the standard Vite settings:
+
+- Build command: `npm run build`
+- Output directory: `dist`
+
+The `vercel.json` rewrite sends routes to `index.html` for the single-page app.
