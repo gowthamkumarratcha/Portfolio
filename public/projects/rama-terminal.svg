@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs><linearGradient id="bg" x1="120" y1="40" x2="1110" y2="690" gradientUnits="userSpaceOnUse"><stop stop-color="#14271F"/><stop offset="1" stop-color="#233D31"/></linearGradient><linearGradient id="glow" x1="960" y1="25" x2="1100" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#A4D5A2" stop-opacity=".22"/><stop offset="1" stop-color="#A4D5A2" stop-opacity="0"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/><path fill="url(#glow)" d="M732 0h468v370H732z"/>
+  <rect x="96" y="82" width="1008" height="510" rx="18" fill="#101A15" stroke="#456451" stroke-width="2"/>
+  <path d="M96 101c0-10.5 8.5-19 19-19h970c10.5 0 19 8.5 19 19v44H96v-44Z" fill="#1D3025"/><circle cx="130" cy="113" r="8" fill="#E78C7D"/><circle cx="158" cy="113" r="8" fill="#E5BD6D"/><circle cx="186" cy="113" r="8" fill="#81BA88"/><text x="600" y="119" fill="#9EB3A3" font-family="Consolas,monospace" font-size="16" text-anchor="middle">rama-ai · local assistant</text>
+  <text x="142" y="209" fill="#A7D7A5" font-family="Consolas,monospace" font-size="21">$ python assistant.py</text>
+  <text x="142" y="265" fill="#ECF1E9" font-family="Consolas,monospace" font-size="22" font-weight="700">RAMA AI</text><text x="254" y="265" fill="#A8B9AA" font-family="Consolas,monospace" font-size="19">— your local voice assistant</text>
+  <text x="142" y="322" fill="#7D9581" font-family="Consolas,monospace" font-size="18">Listening for a command...</text>
+  <text x="142" y="380" fill="#E2C579" font-family="Consolas,monospace" font-size="18">You</text><text x="203" y="380" fill="#F2F4ED" font-family="Consolas,monospace" font-size="18">What's the weather today?</text>
+  <text x="142" y="432" fill="#A7D7A5" font-family="Consolas,monospace" font-size="18">RAMA</text><text x="220" y="432" fill="#D7E3D8" font-family="Consolas,monospace" font-size="18">Checking your local forecast...</text>
+  <text x="142" y="493" fill="#7D9581" font-family="Consolas,monospace" font-size="15">[voice input]  [local Ollama]  [notes &amp; tasks]</text><rect x="144" y="530" width="12" height="22" rx="2" fill="#A7D7A5"/>
+</svg>

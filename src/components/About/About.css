@@ -1,0 +1,31 @@
+.about { background: #fff; padding: 88px 24px 92px; }
+.about-container { max-width: 1120px; margin: 0 auto; }
+.about .section-title { max-width: 760px; margin-bottom: 10px; }
+.about-intro { color: #58675d; font-size: .98rem; margin: 0 0 32px; }
+.about-details-grid { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,.95fr); align-items: stretch; gap: 22px; }
+.education-panel,.certifications-panel { min-width: 0; padding: 25px; border: 1px solid #e0e8e1; border-radius: 14px; background: #fbfcfa; }
+.about-panel-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.about-panel-kicker { color: #718176; font-size: .64rem; font-weight: 800; letter-spacing: .14em; margin: 0 0 4px; }
+.about-panel-heading h3 { color: #203c2a; font-size: 1.14rem; margin: 0; }
+.education-count { color: #607166; font-size: .72rem; white-space: nowrap; }
+.education-timeline { display: grid; list-style: none; margin: 0; padding: 0; }
+.education-item { position: relative; display: grid; grid-template-columns: 18px minmax(0,1fr); gap: 12px; min-height: 82px; }
+.education-item:not(:last-child)::after { position: absolute; content: ''; width: 1px; left: 6px; top: 17px; bottom: 0; background: #d2dfd3; }
+.education-marker { position: relative; z-index: 1; width: 13px; height: 13px; margin-top: 4px; border: 3px solid #28674b; border-radius: 50%; background: #fbfcfa; }
+.education-item:last-child .education-marker { border-color: #fff; outline: 2px solid #28674b; background: #28674b; }
+.education-item-content { min-width: 0; padding-bottom: 17px; }
+.education-item-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 12px; margin-bottom: 3px; }
+.education-item time { color: #567960; font-size: .7rem; font-weight: 800; letter-spacing: .04em; }
+.education-result { color: #3e684a; font-size: .66rem; font-weight: 700; }
+.education-item h4 { color: #203c2a; font-size: .9rem; line-height: 1.4; margin: 0; }
+.education-item p { color: #718176; font-size: .77rem; line-height: 1.45; margin: 2px 0 0; }
+.certifications-list { display: grid; gap: 10px; }
+.certification-card { display: grid; grid-template-columns: 38px minmax(0,1fr); align-items: center; gap: 12px; min-height: 73px; padding: 12px; background: #fff; border: 1px solid #e4ebe4; border-radius: 10px; }
+.certification-code { display: grid; width: 36px; height: 36px; place-items: center; color: #285b3e; background: #e8f0e8; border-radius: 9px; font: 800 .69rem 'Manrope',sans-serif; }
+.certification-card p { color: #718176; font-size: .68rem; font-weight: 700; margin: 0 0 2px; }
+.certification-card h4 { color: #203c2a; font-size: .83rem; line-height: 1.4; margin: 0; }
+.credentials-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 17px; color: #285b3e; font-size: .82rem; font-weight: 800; }
+.credentials-link:hover { color: #14261c; text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:860px) { .about-details-grid { grid-template-columns: 1fr; } }
+@media(max-width:760px) { .about { padding: 66px 20px; } .about .section-title { margin-bottom: 10px; } .about-intro { margin-bottom: 24px; } }
+@media(max-width:460px) { .education-panel,.certifications-panel { padding: 19px 15px; } .about-panel-heading { align-items: flex-start; flex-direction: column; } .education-item-top { align-items: flex-start; flex-direction: column; gap: 1px; } }
