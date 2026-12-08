@@ -78,7 +78,7 @@ export default function Contact() {
             LinkedIn
           </a>
           <a
-            href="https://github.com/gowtham-32112"
+            href="https://github.com/gowthamkumarratcha"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary"

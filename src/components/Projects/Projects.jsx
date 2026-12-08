@@ -4,7 +4,7 @@ import { GitHubCalendar } from 'react-github-calendar';
 import projects from '../../data/projects.js';
 import './Projects.css';
 
-const DEFAULT_USERNAME = 'gowtham-32112';
+const DEFAULT_USERNAME = 'gowthamkumarratcha';
 
 function ProjectCard({ project, repo }) {
   const [imgError, setImgError] = useState(false);

@@ -17,7 +17,7 @@ export default function Home() {
             <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary">View resume <FaExternalLinkAlt aria-hidden="true" /></a>
           </div>
           <div className="home-socials">
-            <a href="https://github.com/gowtham-32112" target="_blank" rel="noopener noreferrer"><FaGithub aria-hidden="true" /> GitHub</a>
+            <a href="https://github.com/gowthamkumarratcha" target="_blank" rel="noopener noreferrer"><FaGithub aria-hidden="true" /> GitHub</a>
             <a href="https://www.linkedin.com/in/gowtham-kumar-ratcha-863771285/" target="_blank" rel="noopener noreferrer"><FaLinkedin aria-hidden="true" /> LinkedIn</a>
             <span>AWS Certified Cloud Practitioner</span>
           </div>
